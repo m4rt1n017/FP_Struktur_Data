@@ -1,0 +1,6 @@
+L 3 MES|Mobil|Toyota Avanza|2025-02-01|13:00|-|-
+L 4 HH|Mobil|Mitsubishi L300|2025-02-29|09:00|-|-
+W 4 HH|Motor|Honda PCX|2026-03-17|07:00|-|-
+DK 4 SIH|Motor|Yamaha NMAX|2026-05-12|12:30|-|-
+P 4 IT|Motor|Honda Vario|2024-01-02|19:00|-|-
+A 12 DI|Motor|Vario|2025-02-01|13:30|-|-
